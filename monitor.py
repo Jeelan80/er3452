@@ -23,7 +23,7 @@ from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 
 API_BASE = "https://vtuapi.internyet.in/api/v2/internships"
-NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "Vtu-Intership--Jeelan")
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "Vtu-Internship-Jeelan")
 NTFY_URL = f"https://ntfy.sh/{NTFY_TOPIC}"
 
 ROOT_DIR = Path(__file__).resolve().parent

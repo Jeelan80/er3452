@@ -12,7 +12,7 @@ Automated GitHub Actions monitor that checks VTU InternYet (`vtu.internyet.in`) 
    - `company.is_application_enabled == true`
    - `company.is_under_scrutiny == false`
 4. When an internship becomes available (**Apply Now**):
-   - Sends a high-priority notification to ntfy topic `Vtu-Intership--Jeelan` (`https://ntfy.sh/Vtu-Intership--Jeelan`) with a direct clickable link.
+   - Sends a high-priority notification to ntfy topic `Vtu-Internship-Jeelan` (`https://ntfy.sh/Vtu-Internship-Jeelan`) with a direct clickable link.
    - Removes the internship from `internships.json` and records it in `notified.json`.
    - Commits and pushes the updated JSON files back to the repo so you never receive duplicate notifications.
 
@@ -21,7 +21,7 @@ Automated GitHub Actions monitor that checks VTU InternYet (`vtu.internyet.in`) 
 In the **ntfy** mobile/desktop app or web client, subscribe to topic:
 
 ```
-Vtu-Intership--Jeelan
+Vtu-Internship-Jeelan
 ```
 
 ## Local Testing
