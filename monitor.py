@@ -128,8 +128,8 @@ def format_notification(item: dict[str, Any], data: dict[str, Any]) -> tuple[str
 
 def send_ntfy(session: requests.Session, item: dict[str, Any], data: dict[str, Any]) -> None:
     header, body = format_notification(item, data)
-    # HTTP headers must be latin-1 encodable; strip non-latin-1 chars from Title if any.
-    safe_header = header.encode("latin-1", errors="ignore").decode("latin-1")
+    # HTTP headers must be latin-1 encodable and single-line.
+    safe_header = " ".join(header.encode("latin-1", errors="ignore").decode("latin-1").split())
     resp = session.post(
         NTFY_URL,
         data=body.encode("utf-8"),
