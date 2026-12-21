@@ -1,6 +1,7 @@
 name: VTU Internship Monitor
 
 on:
+  # Run every 5 minutes (UTC)
   schedule:
     - cron: "*/5 * * * *"
   workflow_dispatch:
