@@ -1,0 +1,282 @@
+"""VTU InternYet internship monitor.
+
+Polls VTU InternYet API for remaining internships in internships.json,
+detects when an internship transitions from 'Under Scrutiny' to 'Apply Now',
+sends an immediate ntfy notification, and removes notified items from
+internships.json so no redundant notifications are sent.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import os
+import sys
+import time
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from datetime import datetime, timezone
+from pathlib import Path
+from typing import Any
+
+import requests
+from requests.adapters import HTTPAdapter
+from urllib3.util.retry import Retry
+
+API_BASE = "https://vtuapi.internyet.in/api/v2/internships"
+NTFY_TOPIC = os.environ.get("NTFY_TOPIC", "Vtu-Intership--Jeelan")
+NTFY_URL = f"https://ntfy.sh/{NTFY_TOPIC}"
+
+ROOT_DIR = Path(__file__).resolve().parent
+INTERNSHIPS_FILE = ROOT_DIR / "internships.json"
+NOTIFIED_FILE = ROOT_DIR / "notified.json"
+
+MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "4"))
+REQUEST_TIMEOUT = 20
+
+
+def build_session() -> requests.Session:
+    session = requests.Session()
+    retry = Retry(
+        total=5,
+        backoff_factor=1.5,
+        status_forcelist=(429, 500, 502, 503, 504),
+        allowed_methods=("GET", "POST"),
+        respect_retry_after_header=True,
+    )
+    adapter = HTTPAdapter(
+        max_retries=retry,
+        pool_connections=MAX_WORKERS + 4,
+        pool_maxsize=MAX_WORKERS + 4,
+    )
+    session.mount("https://", adapter)
+    session.mount("http://", adapter)
+    session.headers.update(
+        {
+            "User-Agent": "Mozilla/5.0 (compatible; VTU-Internship-Monitor/1.0)",
+            "Accept": "application/json",
+            "Origin": "https://vtu.internyet.in",
+            "Referer": "https://vtu.internyet.in/",
+        }
+    )
+    return session
+
+
+def is_apply_now_available(data: dict[str, Any]) -> bool:
+    """Mirror VTU InternYet frontend logic for rendering the 'Apply Now' button."""
+    if data.get("is_closed_or_removed"):
+        return False
+    if not data.get("is_application_enabled", False):
+        return False
+    company = data.get("company") or {}
+    if not company.get("is_application_enabled", False):
+        return False
+    if company.get("is_under_scrutiny", True):
+        return False
+    return True
+
+
+def check_internship(
+    session: requests.Session, item: dict[str, Any]
+) -> tuple[dict[str, Any], str, dict[str, Any] | None]:
+    """Return (item, status, api_data).
+
+    status is one of: 'apply_now', 'under_scrutiny', 'not_available', 'not_found', 'error'.
+    """
+    slug = item["slug"]
+    url = f"{API_BASE}/{slug}"
+    try:
+        resp = session.get(url, timeout=REQUEST_TIMEOUT)
+        if resp.status_code == 404:
+            return item, "not_found", None
+        resp.raise_for_status()
+        payload = resp.json()
+        data = payload.get("data")
+        if not isinstance(data, dict):
+            return item, "error", None
+
+        if is_apply_now_available(data):
+            return item, "apply_now", data
+        company = data.get("company") or {}
+        if company.get("is_under_scrutiny"):
+            return item, "under_scrutiny", data
+        return item, "not_available", data
+    except Exception as exc:  # noqa: BLE001
+        return item, f"error:{type(exc).__name__}", None
+
+
+def format_notification(item: dict[str, Any], data: dict[str, Any]) -> tuple[str, str]:
+    title = data.get("title") or item.get("title") or item["slug"]
+    company_name = (data.get("company") or {}).get("name") or "Unknown Company"
+    work_mode = data.get("work_mode") or "N/A"
+    city = data.get("city") or "N/A"
+    stipend = data.get("stipend")
+    itype = data.get("type") or ""
+    duration = data.get("duration") or "N/A"
+    deadline = data.get("deadline") or "N/A"
+
+    comp_line = f"Stipend: Rs {stipend}" if stipend else f"Type: {itype or 'Free'}"
+    header = f"Apply Now: {title}"
+    body = (
+        f"Company: {company_name}\n"
+        f"Mode: {work_mode} | City: {city}\n"
+        f"{comp_line} | Duration: {duration}\n"
+        f"Deadline: {deadline}\n"
+        f"Link: {item['url']}"
+    )
+    return header, body
+
+
+def send_ntfy(session: requests.Session, item: dict[str, Any], data: dict[str, Any]) -> None:
+    header, body = format_notification(item, data)
+    # HTTP headers must be latin-1 encodable; strip non-latin-1 chars from Title if any.
+    safe_header = header.encode("latin-1", errors="ignore").decode("latin-1")
+    resp = session.post(
+        NTFY_URL,
+        data=body.encode("utf-8"),
+        headers={
+            "Title": safe_header,
+            "Priority": "high",
+            "Tags": "briefcase,tada",
+            "Click": item["url"],
+            "Actions": f"view, Open Internship, {item['url']}",
+        },
+        timeout=REQUEST_TIMEOUT,
+    )
+    resp.raise_for_status()
+
+
+def load_json(path: Path) -> list[dict[str, Any]]:
+    if not path.exists():
+        return []
+    with path.open("r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def save_json(path: Path, data: list[dict[str, Any]]) -> None:
+    with path.open("w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2, ensure_ascii=False)
+        f.write("\n")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Monitor VTU InternYet internships.")
+    parser.add_argument(
+        "--dry-run",
+        action="store_true",
+        help="Check statuses without sending ntfy notifications or modifying JSON files.",
+    )
+    parser.add_argument(
+        "--limit",
+        type=int,
+        default=0,
+        help="Optional limit on number of internships to check (for testing).",
+    )
+    args = parser.parse_args()
+
+    internships = load_json(INTERNSHIPS_FILE)
+    notified = load_json(NOTIFIED_FILE)
+    notified_urls = {entry["url"] for entry in notified if "url" in entry}
+
+    # Ensure already-notified items are never re-checked even if still present.
+    to_check = [item for item in internships if item["url"] not in notified_urls]
+    if args.limit > 0:
+        to_check = to_check[: args.limit]
+
+    if not to_check:
+        print("No internships left to monitor.")
+        return 0
+
+    start = time.monotonic()
+    session = build_session()
+    counts: dict[str, int] = {}
+    newly_available: list[tuple[dict[str, Any], dict[str, Any]]] = []
+
+    # Group internships by company ID prefix (e.g. "570-..." -> "570").
+    # is_under_scrutiny is a company-level flag, so if a company is under
+    # scrutiny we don't need to hammer all its other listings.
+    by_company: dict[str, list[dict[str, Any]]] = {}
+    for item in to_check:
+        company_id = item["slug"].split("-", 1)[0]
+        by_company.setdefault(company_id, []).append(item)
+
+    def check_company_group(group: list[dict[str, Any]]) -> list[tuple[dict[str, Any], str, dict[str, Any] | None]]:
+        results: list[tuple[dict[str, Any], str, dict[str, Any] | None]] = []
+        idx = 0
+        # Find first non-404 listing for this company
+        while idx < len(group):
+            rep_item, rep_status, rep_data = check_internship(session, group[idx])
+            results.append((rep_item, rep_status, rep_data))
+            idx += 1
+            if rep_status != "not_found":
+                break
+        else:
+            return results
+
+        if rep_status == "under_scrutiny":
+            # Remaining listings for this company are also under scrutiny
+            for remaining_item in group[idx:]:
+                results.append((remaining_item, "under_scrutiny_cached", None))
+            return results
+
+        # Otherwise (apply_now, not_available, or error), check remaining listings individually
+        for remaining_item in group[idx:]:
+            results.append(check_internship(session, remaining_item))
+        return results
+
+    with ThreadPoolExecutor(max_workers=MAX_WORKERS) as pool:
+        futures = [pool.submit(check_company_group, group) for group in by_company.values()]
+        for fut in as_completed(futures):
+            for item, status, data in fut.result():
+                counts[status] = counts.get(status, 0) + 1
+                if status == "apply_now" and data is not None:
+                    newly_available.append((item, data))
+
+    elapsed = time.monotonic() - start
+    print(f"Checked {len(to_check)} internships in {elapsed:.1f}s: {counts}")
+
+    if not newly_available:
+        print("No new 'Apply Now' internships found.")
+        return 0
+
+    print(f"Found {len(newly_available)} newly available internship(s)!")
+    notified_now: set[str] = set()
+
+    for item, data in newly_available:
+        title = data.get("title") or item.get("title") or item["slug"]
+        if args.dry_run:
+            print(f"[DRY-RUN] Would notify & remove: {title} ({item['url']})")
+            continue
+        try:
+            send_ntfy(session, item, data)
+            print(f"[NOTIFIED] {title} ({item['url']})")
+            notified_now.add(item["url"])
+            notified.append(
+                {
+                    "slug": item["slug"],
+                    "url": item["url"],
+                    "title": title,
+                    "company": (data.get("company") or {}).get("name"),
+                    "notified_at": datetime.now(timezone.utc).isoformat(),
+                }
+            )
+        except Exception as exc:  # noqa: BLE001
+            print(f"[ERROR] Failed to send ntfy for {item['url']}: {exc}", file=sys.stderr)
+
+    if not args.dry_run and notified_now:
+        updated_internships = [
+            item
+            for item in internships
+            if item["url"] not in notified_now and item["url"] not in notified_urls
+        ]
+        save_json(INTERNSHIPS_FILE, updated_internships)
+        save_json(NOTIFIED_FILE, notified)
+        print(
+            f"Removed {len(notified_now)} notified internship(s). "
+            f"Remaining in watchlist: {len(updated_internships)}"
+        )
+
+    return 0
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())
