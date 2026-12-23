@@ -126,11 +126,13 @@ def format_notification(item: dict[str, Any], data: dict[str, Any]) -> tuple[str
     return header, body
 
 
-def send_ntfy(session: requests.Session, item: dict[str, Any], data: dict[str, Any]) -> None:
+def send_ntfy(item: dict[str, Any], data: dict[str, Any]) -> None:
     header, body = format_notification(item, data)
     # HTTP headers must be latin-1 encodable and single-line.
     safe_header = " ".join(header.encode("latin-1", errors="ignore").decode("latin-1").split())
-    resp = session.post(
+    # Use a clean requests.post (NOT the VTU API session) so we don't send
+    # Origin/Referer: vtu.internyet.in to ntfy.sh, which triggers 40399 blocked.
+    resp = requests.post(
         NTFY_URL,
         data=body.encode("utf-8"),
         headers={
@@ -247,7 +249,7 @@ def main() -> int:
             print(f"[DRY-RUN] Would notify & remove: {title} ({item['url']})")
             continue
         try:
-            send_ntfy(session, item, data)
+            send_ntfy(item, data)
             print(f"[NOTIFIED] {title} ({item['url']})")
             notified_now.add(item["url"])
             notified.append(
