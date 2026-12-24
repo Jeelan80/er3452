@@ -29,8 +29,10 @@ NTFY_URL = f"https://ntfy.sh/{NTFY_TOPIC}"
 ROOT_DIR = Path(__file__).resolve().parent
 INTERNSHIPS_FILE = ROOT_DIR / "internships.json"
 NOTIFIED_FILE = ROOT_DIR / "notified.json"
+SEEN_FILE = ROOT_DIR / "seen.json"
 
 MAX_WORKERS = int(os.environ.get("MAX_WORKERS", "4"))
+DISCOVERY_WORKERS = int(os.environ.get("DISCOVERY_WORKERS", "8"))
 REQUEST_TIMEOUT = 20
 
 
@@ -59,6 +61,63 @@ def build_session() -> requests.Session:
         }
     )
     return session
+
+
+def matches_discovery_criteria(data: dict[str, Any]) -> bool:
+    """Match user criteria: Free or Stipend (not Paid / Paid-Stipend) AND Hybrid or Onsite."""
+    itype = (data.get("type") or "").strip().lower()
+    mode = (data.get("work_mode") or "").strip().lower()
+    if itype not in ("free", "stipend"):
+        return False
+    return mode in ("hybrid", "onsite")
+
+
+def discover_new_internships(
+    session: requests.Session,
+    known_slugs: set[str],
+) -> list[dict[str, Any]]:
+    """Scan all pages of the VTU InternYet listing API for new matching internships."""
+    def fetch_page(page: int) -> dict[str, Any]:
+        resp = session.get(f"{API_BASE}?page={page}", timeout=REQUEST_TIMEOUT)
+        resp.raise_for_status()
+        return resp.json()
+
+    first = fetch_page(1)
+    last_page = int(((first.get("meta") or {}).get("pagination") or {}).get("last_page") or 1)
+    all_rows: list[dict[str, Any]] = list(first.get("data") or [])
+
+    if last_page > 1:
+        with ThreadPoolExecutor(max_workers=DISCOVERY_WORKERS) as pool:
+            futs = [pool.submit(fetch_page, p) for p in range(2, last_page + 1)]
+            for fut in as_completed(futs):
+                all_rows.extend(fut.result().get("data") or [])
+
+    now = datetime.now(timezone.utc).isoformat()
+    discovered: list[dict[str, Any]] = []
+    seen_now: set[str] = set()
+
+    for raw in all_rows:
+        slug = raw.get("slug")
+        if not slug or slug in known_slugs or slug in seen_now:
+            continue
+        if not matches_discovery_criteria(raw):
+            continue
+        seen_now.add(slug)
+        city = raw.get("city")
+        city_name = city.get("name") if isinstance(city, dict) else city
+        discovered.append(
+            {
+                "slug": slug,
+                "url": f"https://vtu.internyet.in/internships/{slug}",
+                "title": raw.get("title") or slug,
+                "type": raw.get("type"),
+                "work_mode": raw.get("work_mode"),
+                "city": city_name,
+                "discovered_at": now,
+            }
+        )
+
+    return discovered
 
 
 def is_apply_now_available(data: dict[str, Any]) -> bool:
@@ -177,7 +236,31 @@ def main() -> int:
 
     internships = load_json(INTERNSHIPS_FILE)
     notified = load_json(NOTIFIED_FILE)
+    seen_raw = load_json(SEEN_FILE)
     notified_urls = {entry["url"] for entry in notified if "url" in entry}
+    known_slugs = (
+        {item["slug"] for item in internships if "slug" in item}
+        | {entry["slug"] for entry in notified if "slug" in entry}
+        | {s for s in seen_raw if isinstance(s, str)}
+    )
+
+    session = build_session()
+    newly_discovered: list[dict[str, Any]] = []
+    if args.limit == 0:
+        disc_start = time.monotonic()
+        try:
+            newly_discovered = discover_new_internships(session, known_slugs)
+            disc_elapsed = time.monotonic() - disc_start
+            if newly_discovered:
+                print(
+                    f"Discovered {len(newly_discovered)} new matching internship(s) "
+                    f"in {disc_elapsed:.1f}s!"
+                )
+                internships.extend(newly_discovered)
+            else:
+                print(f"Discovery scan complete in {disc_elapsed:.1f}s: no new matching listings.")
+        except Exception as exc:  # noqa: BLE001
+            print(f"[WARN] Discovery scan failed (continuing with watchlist): {exc}", file=sys.stderr)
 
     # Ensure already-notified items are never re-checked even if still present.
     to_check = [item for item in internships if item["url"] not in notified_urls]
@@ -189,7 +272,6 @@ def main() -> int:
         return 0
 
     start = time.monotonic()
-    session = build_session()
     counts: dict[str, int] = {}
     newly_available: list[tuple[dict[str, Any], dict[str, Any]]] = []
 
@@ -238,6 +320,9 @@ def main() -> int:
 
     if not newly_available:
         print("No new 'Apply Now' internships found.")
+        if not args.dry_run and newly_discovered:
+            save_json(INTERNSHIPS_FILE, internships)
+            print(f"Saved {len(newly_discovered)} newly discovered internship(s) to watchlist.")
         return 0
 
     print(f"Found {len(newly_available)} newly available internship(s)!")
@@ -264,16 +349,18 @@ def main() -> int:
         except Exception as exc:  # noqa: BLE001
             print(f"[ERROR] Failed to send ntfy for {item['url']}: {exc}", file=sys.stderr)
 
-    if not args.dry_run and notified_now:
+    if not args.dry_run and (notified_now or newly_discovered):
         updated_internships = [
             item
             for item in internships
             if item["url"] not in notified_now and item["url"] not in notified_urls
         ]
         save_json(INTERNSHIPS_FILE, updated_internships)
-        save_json(NOTIFIED_FILE, notified)
+        if notified_now:
+            save_json(NOTIFIED_FILE, notified)
         print(
-            f"Removed {len(notified_now)} notified internship(s). "
+            f"Removed {len(notified_now)} notified internship(s), "
+            f"added {len(newly_discovered)} new listing(s). "
             f"Remaining in watchlist: {len(updated_internships)}"
         )
 

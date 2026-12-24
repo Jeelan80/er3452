@@ -4438,5 +4438,581 @@
     "url": "https://vtu.internyet.in/internships/46-research-intern",
     "title": "Research Intern",
     "row_summary": "536 Research Intern Geoinformatics Reserach Lab Hybrid Hubli 6 mo 2025-07-12"
+  },
+  {
+    "slug": "19-marketing-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-marketing-intern-1",
+    "title": "Marketing Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "19-full-stack-developer-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-full-stack-developer-intern-1",
+    "title": "Full Stack Developer Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "19-front-end-developer-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-front-end-developer-intern-1",
+    "title": "Front-End Developer Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "19-back-end-developer-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-back-end-developer-intern-1",
+    "title": "Back-End Developer Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "19-community-engagement-intern",
+    "url": "https://vtu.internyet.in/internships/19-community-engagement-intern",
+    "title": "Community Engagement Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1299-power-electronics-and-power-systems-internship-renewable-energy-ev-technology-and-matlab-simulink",
+    "url": "https://vtu.internyet.in/internships/1299-power-electronics-and-power-systems-internship-renewable-energy-ev-technology-and-matlab-simulink",
+    "title": "Power Electronics and Power Systems Internship – Renewable Energy, EV Technology and MATLAB Simulink",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1427-backend-development-1",
+    "url": "https://vtu.internyet.in/internships/1427-backend-development-1",
+    "title": "Backend Development",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1441-embedded-hardware-designer",
+    "url": "https://vtu.internyet.in/internships/1441-embedded-hardware-designer",
+    "title": "Embedded Hardware Designer",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Hubli",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-devops-and-mlops-intern-ai-in-deployment",
+    "url": "https://vtu.internyet.in/internships/42-devops-and-mlops-intern-ai-in-deployment",
+    "title": "DevOps and MLOps Intern (AI in Deployment)",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-ai-powered-software-testing-qa-intern",
+    "url": "https://vtu.internyet.in/internships/42-ai-powered-software-testing-qa-intern",
+    "title": "AI-Powered Software Testing (QA) Intern",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-ai-assisted-full-stack-developer-intern",
+    "url": "https://vtu.internyet.in/internships/42-ai-assisted-full-stack-developer-intern",
+    "title": "AI-Assisted Full Stack Developer Intern",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-robotics-physical-ai-using-so-101-robotic-arms",
+    "url": "https://vtu.internyet.in/internships/42-robotics-physical-ai-using-so-101-robotic-arms",
+    "title": "Robotics-Physical AI Using SO-101 Robotic Arms",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-based-water-purifier-monitoring-and-filter-life-estimation",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-based-water-purifier-monitoring-and-filter-life-estimation",
+    "title": "Embedded Systems-Based Water Purifier Monitoring and Filter Life Estimation",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-and-product-development",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-and-product-development",
+    "title": "Embedded Systems and Product Development",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "92-ai-powered-software-engineer",
+    "url": "https://vtu.internyet.in/internships/92-ai-powered-software-engineer",
+    "title": "AI Powered Software Engineer",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Belagavi",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "225-business-development-associate-1",
+    "url": "https://vtu.internyet.in/internships/225-business-development-associate-1",
+    "title": "Business Development Associate",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "809-mca-exclusive-python-full-stack-+ai",
+    "url": "https://vtu.internyet.in/internships/809-mca-exclusive-python-full-stack-+ai",
+    "title": "MCA EXCLUSIVE-PYTHON FULL STACK +AI",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "809-robotics-internship",
+    "url": "https://vtu.internyet.in/internships/809-robotics-internship",
+    "title": "Robotics Internship",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1035-generative-ai-llm-ai-agent-intern",
+    "url": "https://vtu.internyet.in/internships/1035-generative-ai-llm-ai-agent-intern",
+    "title": "Generative AI / LLM / AI Agent Intern",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1035-full-stack-development-intern",
+    "url": "https://vtu.internyet.in/internships/1035-full-stack-development-intern",
+    "title": "Full Stack Development Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1415-business-growth-outreach-intern",
+    "url": "https://vtu.internyet.in/internships/1415-business-growth-outreach-intern",
+    "title": "Business Growth & Outreach Intern",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1415-outreach-and-technical-officer-internship-1",
+    "url": "https://vtu.internyet.in/internships/1415-outreach-and-technical-officer-internship-1",
+    "title": "Outreach and Technical Officer Internship",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "327-professional-internship-in-mechanical-product-design-manufacturing-engineering-industry-oriented-design-analysis-and-manufacturing",
+    "url": "https://vtu.internyet.in/internships/327-professional-internship-in-mechanical-product-design-manufacturing-engineering-industry-oriented-design-analysis-and-manufacturing",
+    "title": "Professional Internship in Mechanical Product Design & Manufacturing Engineering – Industry-Oriented Design, Analysis and Manufacturing",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "vijayapura",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "327-bim-based-building-design-and-coordination-using-revit-architecture-and-navisworks",
+    "url": "https://vtu.internyet.in/internships/327-bim-based-building-design-and-coordination-using-revit-architecture-and-navisworks",
+    "title": "BIM-Based Building Design and Coordination using Revit Architecture and Navisworks",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "vijayapura",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1299-machine-design-and-manufacturing-internship-using-catia-and-autocad",
+    "url": "https://vtu.internyet.in/internships/1299-machine-design-and-manufacturing-internship-using-catia-and-autocad",
+    "title": "Machine Design and Manufacturing Internship Using CATIA and AutoCAD",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1317-data-science-intern",
+    "url": "https://vtu.internyet.in/internships/1317-data-science-intern",
+    "title": "Data science Intern",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "187-business-development-representative-bdr-internship",
+    "url": "https://vtu.internyet.in/internships/187-business-development-representative-bdr-internship",
+    "title": "Business Development Representative (BDR) Internship",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1444-trainer-iot-embedded-systems",
+    "url": "https://vtu.internyet.in/internships/1444-trainer-iot-embedded-systems",
+    "title": "Trainer – IoT & Embedded Systems",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1444-embedded-systems-trainee",
+    "url": "https://vtu.internyet.in/internships/1444-embedded-systems-trainee",
+    "title": "Embedded Systems - Trainee",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "328-practical-ai-engineering-machine-learning-deep-learning-and-nlp",
+    "url": "https://vtu.internyet.in/internships/328-practical-ai-engineering-machine-learning-deep-learning-and-nlp",
+    "title": "Practical AI Engineering: Machine Learning, Deep Learning and NLP.",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Davanagere",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-data-analytics-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-data-analytics-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Data Analytics – Internship & Project Deployment Program with Google Collaborated Projects",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-data-science-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-data-science-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Data Science – Internship & Project Deployment Program with Google Collaborated Projects",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "298-artificial-intelligence-and-machine-learning-+-data-science-1",
+    "url": "https://vtu.internyet.in/internships/298-artificial-intelligence-and-machine-learning-+-data-science-1",
+    "title": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING + DATA SCIENCE",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "298-cloud-computing-and-devops",
+    "url": "https://vtu.internyet.in/internships/298-cloud-computing-and-devops",
+    "title": "CLOUD COMPUTING AND DEVOPS",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "298-data-analytics-1",
+    "url": "https://vtu.internyet.in/internships/298-data-analytics-1",
+    "title": "DATA ANALYTICS",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "298-full-stack-mobile-application-1",
+    "url": "https://vtu.internyet.in/internships/298-full-stack-mobile-application-1",
+    "title": "FULL STACK MOBILE APPLICATION",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "298-full-stack-web-mern-development",
+    "url": "https://vtu.internyet.in/internships/298-full-stack-web-mern-development",
+    "title": "FULL STACK WEB (MERN) DEVELOPMENT",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-java-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-java-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Java Full Stack Development – Internship & Project Deployment Program with Google collaborated projects",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-python-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-python-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Python Full Stack Development – Internship & Project Deployment Program with Google collaborated projects",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-software-testing-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-software-testing-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Software Testing – Internship & Project Deployment Program with Google Collaborated Projects",
+    "type": "Stipend",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1020-autocad-with-autodesk-certified",
+    "url": "https://vtu.internyet.in/internships/1020-autocad-with-autodesk-certified",
+    "title": "AutoCAD with Autodesk Certified",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1020-full-stack-java-fsj-1",
+    "url": "https://vtu.internyet.in/internships/1020-full-stack-java-fsj-1",
+    "title": "Full Stack Java (FSJ)",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1362-software-automation-engineer-intern",
+    "url": "https://vtu.internyet.in/internships/1362-software-automation-engineer-intern",
+    "title": "Software Automation Engineer Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mysuru",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1030-trainee-engineer-1",
+    "url": "https://vtu.internyet.in/internships/1030-trainee-engineer-1",
+    "title": "TRAINEE ENGINEER",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-embedded-systems",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems",
+    "title": "Embedded Systems",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-based-lpg-gas-leakage-detection-and-safety-automation",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-based-lpg-gas-leakage-detection-and-safety-automation",
+    "title": "Embedded Systems-Based LPG Gas Leakage Detection and Safety Automation",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1411-artificial-intelligence-machine-learning",
+    "url": "https://vtu.internyet.in/internships/1411-artificial-intelligence-machine-learning",
+    "title": "Artificial Intelligence & Machine Learning",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Hubli",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "956-full-stack-developer-intern",
+    "url": "https://vtu.internyet.in/internships/956-full-stack-developer-intern",
+    "title": "Full Stack Developer Intern",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Chitradurga",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "809-pythonfull-stack",
+    "url": "https://vtu.internyet.in/internships/809-pythonfull-stack",
+    "title": "pythonfull stack",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1409-social-media-marketing-intern",
+    "url": "https://vtu.internyet.in/internships/1409-social-media-marketing-intern",
+    "title": "Social Media Marketing Intern",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1409-scientific-journal-writer",
+    "url": "https://vtu.internyet.in/internships/1409-scientific-journal-writer",
+    "title": "Scientific Journal Writer",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-based-electrical-energy-monitoring-and-automated-load-management",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-based-electrical-energy-monitoring-and-automated-load-management",
+    "title": "Embedded Systems-Based Electrical Energy Monitoring and Automated Load Management",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Mangalore",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1409-cms-website-developer",
+    "url": "https://vtu.internyet.in/internships/1409-cms-website-developer",
+    "title": "CMS Website Developer",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1409-cross-platform-mobile-app-developer",
+    "url": "https://vtu.internyet.in/internships/1409-cross-platform-mobile-app-developer",
+    "title": "Cross-Platform Mobile App Developer",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1409-ai-intern-embedded-systems-video-analytics",
+    "url": "https://vtu.internyet.in/internships/1409-ai-intern-embedded-systems-video-analytics",
+    "title": "AI Intern (Embedded Systems) – Video Analytics",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-web-technologies-using-react-offline",
+    "url": "https://vtu.internyet.in/internships/886-web-technologies-using-react-offline",
+    "title": "Web Technologies Using React - Offline",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-python-full-stack-development-offline",
+    "url": "https://vtu.internyet.in/internships/886-python-full-stack-development-offline",
+    "title": "Python Full Stack Development - Offline",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "886-java-full-stack-development-offline",
+    "url": "https://vtu.internyet.in/internships/886-java-full-stack-development-offline",
+    "title": "Java Full Stack Development - Offline",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "2791-iot-intern",
+    "url": "https://vtu.internyet.in/internships/2791-iot-intern",
+    "title": "IOT Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1035-web-development-intern",
+    "url": "https://vtu.internyet.in/internships/1035-web-development-intern",
+    "title": "Web Development Intern",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "260-software-development-engineer",
+    "url": "https://vtu.internyet.in/internships/260-software-development-engineer",
+    "title": "Software Development Engineer",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Davanagere",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1371-embedded-intern",
+    "url": "https://vtu.internyet.in/internships/1371-embedded-intern",
+    "title": "Embedded Intern",
+    "type": "Free",
+    "work_mode": "Onsite",
+    "city": "Bengaluru Urban",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "1189-software-engineer-intern",
+    "url": "https://vtu.internyet.in/internships/1189-software-engineer-intern",
+    "title": "Software Engineer Intern",
+    "type": "Stipend",
+    "work_mode": "Hybrid",
+    "city": "Bangalore Rural",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
+  },
+  {
+    "slug": "41-embedded-systems - 2",
+    "url": "https://vtu.internyet.in/internships/41-embedded-systems - 2",
+    "title": "Embedded Systems",
+    "type": "Free",
+    "work_mode": "Hybrid",
+    "city": "Mysuru",
+    "discovered_at": "2026-12-24T09:23:21.376854+00:00"
   }
 ]
