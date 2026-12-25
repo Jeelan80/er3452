@@ -1580,5 +1580,467 @@
     "title": "Java Full Stack Development Internship",
     "company": "REDHILL SOFTEC",
     "notified_at": "2026-12-25T17:27:52.098849+00:00"
+  },
+  {
+    "slug": "314-full-stack-web-development",
+    "url": "https://vtu.internyet.in/internships/314-full-stack-web-development",
+    "title": "Full stack web development",
+    "company": "REDHILL SOFTEC",
+    "notified_at": "2026-12-25T17:42:55.171161+00:00"
+  },
+  {
+    "slug": "675-ml-and-ai-engineer-onsite",
+    "url": "https://vtu.internyet.in/internships/675-ml-and-ai-engineer-onsite",
+    "title": "ML and AI engineer - onsite",
+    "company": "Palle Consulting Services Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:42:55.408872+00:00"
+  },
+  {
+    "slug": "675-data-science-intern-onsite",
+    "url": "https://vtu.internyet.in/internships/675-data-science-intern-onsite",
+    "title": "Data Science Intern - onsite",
+    "company": "Palle Consulting Services Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:42:55.670339+00:00"
+  },
+  {
+    "slug": "675-python-full-stack-development-internship-with-ai-integration",
+    "url": "https://vtu.internyet.in/internships/675-python-full-stack-development-internship-with-ai-integration",
+    "title": "Python Full Stack Development Internship with AI integration",
+    "company": "Palle Consulting Services Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:42:55.908359+00:00"
+  },
+  {
+    "slug": "1243-ai-ml-research-development-intern",
+    "url": "https://vtu.internyet.in/internships/1243-ai-ml-research-development-intern",
+    "title": "AI/ML Research & Development Intern",
+    "company": "Aislyn Technologies Pvt Ltd",
+    "notified_at": "2026-12-25T17:42:56.172330+00:00"
+  },
+  {
+    "slug": "1243-ai-full-stack-development",
+    "url": "https://vtu.internyet.in/internships/1243-ai-full-stack-development",
+    "title": "AI Full stack Development",
+    "company": "Aislyn Technologies Pvt Ltd",
+    "notified_at": "2026-12-25T17:42:56.409115+00:00"
+  },
+  {
+    "slug": "1243-iot-and-artificial-intelligence-intern",
+    "url": "https://vtu.internyet.in/internships/1243-iot-and-artificial-intelligence-intern",
+    "title": "IoT and Artificial Intelligence Intern",
+    "company": "Aislyn Technologies Pvt Ltd",
+    "notified_at": "2026-12-25T17:42:56.646542+00:00"
+  },
+  {
+    "slug": "1299-embedded-trainee",
+    "url": "https://vtu.internyet.in/internships/1299-embedded-trainee",
+    "title": "Embedded Trainee",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:56.908986+00:00"
+  },
+  {
+    "slug": "1299-software-intern",
+    "url": "https://vtu.internyet.in/internships/1299-software-intern",
+    "title": "Software Intern",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:57.148542+00:00"
+  },
+  {
+    "slug": "1299-embedded-developer",
+    "url": "https://vtu.internyet.in/internships/1299-embedded-developer",
+    "title": "Embedded Developer",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:57.385215+00:00"
+  },
+  {
+    "slug": "1299-internship-on-software-development",
+    "url": "https://vtu.internyet.in/internships/1299-internship-on-software-development",
+    "title": "Internship on Software Development",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:57.650419+00:00"
+  },
+  {
+    "slug": "1299-software-trainee",
+    "url": "https://vtu.internyet.in/internships/1299-software-trainee",
+    "title": "Software Trainee",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:57.913261+00:00"
+  },
+  {
+    "slug": "1299-power-electronics-and-power-systems-internship-renewable-energy-ev-technology-and-matlab-simulink",
+    "url": "https://vtu.internyet.in/internships/1299-power-electronics-and-power-systems-internship-renewable-energy-ev-technology-and-matlab-simulink",
+    "title": "Power Electronics and Power Systems Internship – Renewable Energy, EV Technology and MATLAB Simulink",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:58.174264+00:00"
+  },
+  {
+    "slug": "1299-machine-design-and-manufacturing-internship-using-catia-and-autocad",
+    "url": "https://vtu.internyet.in/internships/1299-machine-design-and-manufacturing-internship-using-catia-and-autocad",
+    "title": "Machine Design and Manufacturing Internship Using CATIA and AutoCAD",
+    "company": "Technofly Solutions Private Limited",
+    "notified_at": "2026-12-25T17:42:58.414616+00:00"
+  },
+  {
+    "slug": "259-web-development-intern",
+    "url": "https://vtu.internyet.in/internships/259-web-development-intern",
+    "title": "Web Development Intern",
+    "company": "EtherX Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T17:42:58.680621+00:00"
+  },
+  {
+    "slug": "259-software-development-intern",
+    "url": "https://vtu.internyet.in/internships/259-software-development-intern",
+    "title": "Software Development Intern",
+    "company": "EtherX Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T17:42:58.920930+00:00"
+  },
+  {
+    "slug": "259-cloud-computing-intern",
+    "url": "https://vtu.internyet.in/internships/259-cloud-computing-intern",
+    "title": "Cloud Computing Intern",
+    "company": "EtherX Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T17:42:59.160081+00:00"
+  },
+  {
+    "slug": "886-full-stack-development-using-python-powered-by-ai",
+    "url": "https://vtu.internyet.in/internships/886-full-stack-development-using-python-powered-by-ai",
+    "title": "Full Stack Development Using Python Powered by AI",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:42:59.399112+00:00"
+  },
+  {
+    "slug": "886-full-stack-developer-using-java-powered-by-ai",
+    "url": "https://vtu.internyet.in/internships/886-full-stack-developer-using-java-powered-by-ai",
+    "title": "Full Stack Developer Using Java Powered by AI",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:42:59.659617+00:00"
+  },
+  {
+    "slug": "886-data-analytics-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-data-analytics-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Data Analytics – Internship & Project Deployment Program with Google Collaborated Projects",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:42:59.921808+00:00"
+  },
+  {
+    "slug": "886-data-science-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-data-science-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Data Science – Internship & Project Deployment Program with Google Collaborated Projects",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:00.187890+00:00"
+  },
+  {
+    "slug": "886-java-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-java-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Java Full Stack Development – Internship & Project Deployment Program with Google collaborated projects",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:00.449309+00:00"
+  },
+  {
+    "slug": "886-python-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-python-full-stack-development-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Python Full Stack Development – Internship & Project Deployment Program with Google collaborated projects",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:00.713081+00:00"
+  },
+  {
+    "slug": "886-software-testing-internship-project-deployment-program-with-google-collaborated-projects",
+    "url": "https://vtu.internyet.in/internships/886-software-testing-internship-project-deployment-program-with-google-collaborated-projects",
+    "title": "Software Testing – Internship & Project Deployment Program with Google Collaborated Projects",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:00.952602+00:00"
+  },
+  {
+    "slug": "886-web-technologies-using-react-offline",
+    "url": "https://vtu.internyet.in/internships/886-web-technologies-using-react-offline",
+    "title": "Web Technologies Using React - Offline",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:01.213543+00:00"
+  },
+  {
+    "slug": "886-python-full-stack-development-offline",
+    "url": "https://vtu.internyet.in/internships/886-python-full-stack-development-offline",
+    "title": "Python Full Stack Development - Offline",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:01.474563+00:00"
+  },
+  {
+    "slug": "886-java-full-stack-development-offline",
+    "url": "https://vtu.internyet.in/internships/886-java-full-stack-development-offline",
+    "title": "Java Full Stack Development - Offline",
+    "company": "Vstand4U Technologies Pvt LTD",
+    "notified_at": "2026-12-25T17:43:01.716589+00:00"
+  },
+  {
+    "slug": "391-mechanical-automobile-aerospace-industrial-production",
+    "url": "https://vtu.internyet.in/internships/391-mechanical-automobile-aerospace-industrial-production",
+    "title": "MECHANICAL/AUTOMOBILE/AEROSPACE/INDUSTRIAL PRODUCTION",
+    "company": "WINSUN GLOBAL TECH PVT LTD",
+    "notified_at": "2026-12-25T17:43:01.955640+00:00"
+  },
+  {
+    "slug": "1020-autocad-with-autodesk-certified",
+    "url": "https://vtu.internyet.in/internships/1020-autocad-with-autodesk-certified",
+    "title": "AutoCAD with Autodesk Certified",
+    "company": "Persevex Education Consultancy LLP",
+    "notified_at": "2026-12-25T17:43:02.194270+00:00"
+  },
+  {
+    "slug": "1020-full-stack-java-fsj-1",
+    "url": "https://vtu.internyet.in/internships/1020-full-stack-java-fsj-1",
+    "title": "Full Stack Java (FSJ)",
+    "company": "Persevex Education Consultancy LLP",
+    "notified_at": "2026-12-25T17:43:02.431222+00:00"
+  },
+  {
+    "slug": "260-software-development-engineer",
+    "url": "https://vtu.internyet.in/internships/260-software-development-engineer",
+    "title": "Software Development Engineer",
+    "company": "Abeyaantrix Edusoft LLP",
+    "notified_at": "2026-12-25T17:43:02.692514+00:00"
+  },
+  {
+    "slug": "1371-embedded-intern",
+    "url": "https://vtu.internyet.in/internships/1371-embedded-intern",
+    "title": "Embedded Intern",
+    "company": "TENET TECHNETRONICS",
+    "notified_at": "2026-12-25T17:43:02.929804+00:00"
+  },
+  {
+    "slug": "298-artificial-intelligence-and-machine-learning-+-data-science-1",
+    "url": "https://vtu.internyet.in/internships/298-artificial-intelligence-and-machine-learning-+-data-science-1",
+    "title": "ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING + DATA SCIENCE",
+    "company": "CodeLab Systems[Dataqueue Systems]",
+    "notified_at": "2026-12-25T17:43:03.193861+00:00"
+  },
+  {
+    "slug": "298-cloud-computing-and-devops",
+    "url": "https://vtu.internyet.in/internships/298-cloud-computing-and-devops",
+    "title": "CLOUD COMPUTING AND DEVOPS",
+    "company": "CodeLab Systems[Dataqueue Systems]",
+    "notified_at": "2026-12-25T17:43:03.432095+00:00"
+  },
+  {
+    "slug": "298-data-analytics-1",
+    "url": "https://vtu.internyet.in/internships/298-data-analytics-1",
+    "title": "DATA ANALYTICS",
+    "company": "CodeLab Systems[Dataqueue Systems]",
+    "notified_at": "2026-12-25T17:43:03.669978+00:00"
+  },
+  {
+    "slug": "298-full-stack-mobile-application-1",
+    "url": "https://vtu.internyet.in/internships/298-full-stack-mobile-application-1",
+    "title": "FULL STACK MOBILE APPLICATION",
+    "company": "CodeLab Systems[Dataqueue Systems]",
+    "notified_at": "2026-12-25T17:43:03.930223+00:00"
+  },
+  {
+    "slug": "298-full-stack-web-mern-development",
+    "url": "https://vtu.internyet.in/internships/298-full-stack-web-mern-development",
+    "title": "FULL STACK WEB (MERN) DEVELOPMENT",
+    "company": "CodeLab Systems[Dataqueue Systems]",
+    "notified_at": "2026-12-25T17:43:04.191150+00:00"
+  },
+  {
+    "slug": "1409-social-media-marketing-intern",
+    "url": "https://vtu.internyet.in/internships/1409-social-media-marketing-intern",
+    "title": "Social Media Marketing Intern",
+    "company": "DeepCognix AI Labs Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:43:04.429114+00:00"
+  },
+  {
+    "slug": "1409-scientific-journal-writer",
+    "url": "https://vtu.internyet.in/internships/1409-scientific-journal-writer",
+    "title": "Scientific Journal Writer",
+    "company": "DeepCognix AI Labs Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:43:04.666235+00:00"
+  },
+  {
+    "slug": "1409-cms-website-developer",
+    "url": "https://vtu.internyet.in/internships/1409-cms-website-developer",
+    "title": "CMS Website Developer",
+    "company": "DeepCognix AI Labs Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:43:04.902895+00:00"
+  },
+  {
+    "slug": "1409-cross-platform-mobile-app-developer",
+    "url": "https://vtu.internyet.in/internships/1409-cross-platform-mobile-app-developer",
+    "title": "Cross-Platform Mobile App Developer",
+    "company": "DeepCognix AI Labs Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:43:05.142173+00:00"
+  },
+  {
+    "slug": "1409-ai-intern-embedded-systems-video-analytics",
+    "url": "https://vtu.internyet.in/internships/1409-ai-intern-embedded-systems-video-analytics",
+    "title": "AI Intern (Embedded Systems) – Video Analytics",
+    "company": "DeepCognix AI Labs Pvt. Ltd.",
+    "notified_at": "2026-12-25T17:43:05.380794+00:00"
+  },
+  {
+    "slug": "6320-html-and-css-internship-accessible-website-design",
+    "url": "https://vtu.internyet.in/internships/6320-html-and-css-internship-accessible-website-design",
+    "title": "HTML and CSS Internship – Accessible Website Design",
+    "company": "CADD-X ACADEMY",
+    "notified_at": "2026-12-25T17:43:05.643205+00:00"
+  },
+  {
+    "slug": "6320-front-end-web-development-responsive-website-design-using-html-and-css",
+    "url": "https://vtu.internyet.in/internships/6320-front-end-web-development-responsive-website-design-using-html-and-css",
+    "title": "Front-End Web Development & Responsive Website Design Using HTML and CSS",
+    "company": "CADD-X ACADEMY",
+    "notified_at": "2026-12-25T17:43:05.907276+00:00"
+  },
+  {
+    "slug": "13288-software-engineering-intern",
+    "url": "https://vtu.internyet.in/internships/13288-software-engineering-intern",
+    "title": "Software Engineering Intern",
+    "company": "Hitek Engineering Solutions",
+    "notified_at": "2026-12-25T17:43:06.146225+00:00"
+  },
+  {
+    "slug": "122-embedded-systems-iot-aiml-datascience-externals",
+    "url": "https://vtu.internyet.in/internships/122-embedded-systems-iot-aiml-datascience-externals",
+    "title": "Embedded Systems_IOT_AIML_DataScience_Externals",
+    "company": "Loginware Softtec Pvt Ltd",
+    "notified_at": "2026-12-25T17:43:06.408333+00:00"
+  },
+  {
+    "slug": "122-embedded-systems-and-iot-for-jyothy-institute-of-technology",
+    "url": "https://vtu.internyet.in/internships/122-embedded-systems-and-iot-for-jyothy-institute-of-technology",
+    "title": "Embedded Systems and IOT - for Jyothy Institute of Technology",
+    "company": "Loginware Softtec Pvt Ltd",
+    "notified_at": "2026-12-25T17:43:06.670071+00:00"
+  },
+  {
+    "slug": "1001-internship-training-program-for-final-year-engineering-students-at-ngt",
+    "url": "https://vtu.internyet.in/internships/1001-internship-training-program-for-final-year-engineering-students-at-ngt",
+    "title": "Internship Training program for final year engineering students at NGT",
+    "company": "Nexmento Global Tech Pvt Ltd",
+    "notified_at": "2026-12-25T17:43:06.932284+00:00"
+  },
+  {
+    "slug": "42-ai-powered-software-testing-qa-intern",
+    "url": "https://vtu.internyet.in/internships/42-ai-powered-software-testing-qa-intern",
+    "title": "AI-Powered Software Testing (QA) Intern",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:07.195254+00:00"
+  },
+  {
+    "slug": "42-ai-assisted-full-stack-developer-intern",
+    "url": "https://vtu.internyet.in/internships/42-ai-assisted-full-stack-developer-intern",
+    "title": "AI-Assisted Full Stack Developer Intern",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:07.433449+00:00"
+  },
+  {
+    "slug": "42-robotics-physical-ai-using-so-101-robotic-arms",
+    "url": "https://vtu.internyet.in/internships/42-robotics-physical-ai-using-so-101-robotic-arms",
+    "title": "Robotics-Physical AI Using SO-101 Robotic Arms",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:07.672276+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-based-water-purifier-monitoring-and-filter-life-estimation",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-based-water-purifier-monitoring-and-filter-life-estimation",
+    "title": "Embedded Systems-Based Water Purifier Monitoring and Filter Life Estimation",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:07.911312+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-and-product-development",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-and-product-development",
+    "title": "Embedded Systems and Product Development",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:08.174641+00:00"
+  },
+  {
+    "slug": "42-embedded-systems",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems",
+    "title": "Embedded Systems",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:08.414900+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-based-lpg-gas-leakage-detection-and-safety-automation",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-based-lpg-gas-leakage-detection-and-safety-automation",
+    "title": "Embedded Systems-Based LPG Gas Leakage Detection and Safety Automation",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:08.655763+00:00"
+  },
+  {
+    "slug": "42-embedded-systems-based-electrical-energy-monitoring-and-automated-load-management",
+    "url": "https://vtu.internyet.in/internships/42-embedded-systems-based-electrical-energy-monitoring-and-automated-load-management",
+    "title": "Embedded Systems-Based Electrical Energy Monitoring and Automated Load Management",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T17:43:08.892753+00:00"
+  },
+  {
+    "slug": "13110-manufacturing-production",
+    "url": "https://vtu.internyet.in/internships/13110-manufacturing-production",
+    "title": "Manufacturing & Production",
+    "company": "Enroot Newtech LLP",
+    "notified_at": "2026-12-25T17:43:09.130575+00:00"
+  },
+  {
+    "slug": "12648-full-stack-developer-intern-mern-stack",
+    "url": "https://vtu.internyet.in/internships/12648-full-stack-developer-intern-mern-stack",
+    "title": "Full Stack Developer Intern – MERN Stack",
+    "company": "Deviputra Private Limited",
+    "notified_at": "2026-12-25T17:43:09.369617+00:00"
+  },
+  {
+    "slug": "12648-data-analytics-business-intelligence",
+    "url": "https://vtu.internyet.in/internships/12648-data-analytics-business-intelligence",
+    "title": "Data Analytics & Business Intelligence",
+    "company": "Deviputra Private Limited",
+    "notified_at": "2026-12-25T17:43:10.315878+00:00"
+  },
+  {
+    "slug": "555-iiot",
+    "url": "https://vtu.internyet.in/internships/555-iiot",
+    "title": "IIOT",
+    "company": "HAEGL TECHNOLOGIES PVT LTD",
+    "notified_at": "2026-12-25T17:43:10.576157+00:00"
+  },
+  {
+    "slug": "555-django-with-artificial-intelligence-ai-1",
+    "url": "https://vtu.internyet.in/internships/555-django-with-artificial-intelligence-ai-1",
+    "title": "Django with Artificial Intelligence (AI)",
+    "company": "HAEGL TECHNOLOGIES PVT LTD",
+    "notified_at": "2026-12-25T17:43:10.814893+00:00"
+  },
+  {
+    "slug": "773-r-d-engineer-intern",
+    "url": "https://vtu.internyet.in/internships/773-r-d-engineer-intern",
+    "title": "R&D Engineer -Intern",
+    "company": "Winman Software India LLP",
+    "notified_at": "2026-12-25T17:43:11.076857+00:00"
+  },
+  {
+    "slug": "773-quality-assurance-engineer-intern-1",
+    "url": "https://vtu.internyet.in/internships/773-quality-assurance-engineer-intern-1",
+    "title": "Quality Assurance Engineer -Intern",
+    "company": "Winman Software India LLP",
+    "notified_at": "2026-12-25T17:43:11.339552+00:00"
+  },
+  {
+    "slug": "773-software-engineer-intern-1",
+    "url": "https://vtu.internyet.in/internships/773-software-engineer-intern-1",
+    "title": "Software Engineer -Intern",
+    "company": "Winman Software India LLP",
+    "notified_at": "2026-12-25T17:43:11.601457+00:00"
+  },
+  {
+    "slug": "773-system-engineer-intern-1",
+    "url": "https://vtu.internyet.in/internships/773-system-engineer-intern-1",
+    "title": "System Engineer -Intern",
+    "company": "Winman Software India LLP",
+    "notified_at": "2026-12-25T17:43:11.867253+00:00"
+  },
+  {
+    "slug": "993-software-engineer-intern-full-stack",
+    "url": "https://vtu.internyet.in/internships/993-software-engineer-intern-full-stack",
+    "title": "Software Engineer Intern - Full Stack",
+    "company": "Yaticorp India Private Limited",
+    "notified_at": "2026-12-25T17:43:25.421769+00:00"
   }
 ]
