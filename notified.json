@@ -152,5 +152,453 @@
     "title": "Civil Engineering Internship – Construction Management, Quantity Surveying & Site Engineering",
     "company": "CADD MASTER DAVANAGERE",
     "notified_at": "2026-12-25T15:50:25.776156+00:00"
+  },
+  {
+    "slug": "48-web-development",
+    "url": "https://vtu.internyet.in/internships/48-web-development",
+    "title": "Web Development",
+    "company": "MEVI TECHNOLOGIES LLP",
+    "notified_at": "2026-12-25T16:36:47.291790+00:00"
+  },
+  {
+    "slug": "1026-grc-consultant",
+    "url": "https://vtu.internyet.in/internships/1026-grc-consultant",
+    "title": "GRC Consultant",
+    "company": "Cyberfyx",
+    "notified_at": "2026-12-25T16:36:47.401320+00:00"
+  },
+  {
+    "slug": "2731-software-development-intern",
+    "url": "https://vtu.internyet.in/internships/2731-software-development-intern",
+    "title": "Software Development Intern",
+    "company": "SAHYNEX TECHSOLUTIONS PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:47.497842+00:00"
+  },
+  {
+    "slug": "7728-build-creo-1",
+    "url": "https://vtu.internyet.in/internships/7728-build-creo-1",
+    "title": "Build @ Creo",
+    "company": "Creo IT Private Limited",
+    "notified_at": "2026-12-25T16:36:47.607174+00:00"
+  },
+  {
+    "slug": "1085-silico-intern-2027",
+    "url": "https://vtu.internyet.in/internships/1085-silico-intern-2027",
+    "title": "Silico-Intern-2027",
+    "company": "insilicomics",
+    "notified_at": "2026-12-25T16:36:47.703519+00:00"
+  },
+  {
+    "slug": "1085-silico-intern",
+    "url": "https://vtu.internyet.in/internships/1085-silico-intern",
+    "title": "Silico-Intern",
+    "company": "insilicomics",
+    "notified_at": "2026-12-25T16:36:47.805195+00:00"
+  },
+  {
+    "slug": "1281-software-developer-intern",
+    "url": "https://vtu.internyet.in/internships/1281-software-developer-intern",
+    "title": "Software Developer Intern",
+    "company": "Belageri Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:47.907327+00:00"
+  },
+  {
+    "slug": "1281-intern-developer",
+    "url": "https://vtu.internyet.in/internships/1281-intern-developer",
+    "title": "Intern – Developer",
+    "company": "Belageri Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:48.014140+00:00"
+  },
+  {
+    "slug": "1447-internship-for-m-tech-in-structural-engineering",
+    "url": "https://vtu.internyet.in/internships/1447-internship-for-m-tech-in-structural-engineering",
+    "title": "Internship for M.Tech in Structural Engineering",
+    "company": "KRV BUILDERS & DEVELOPERS",
+    "notified_at": "2026-12-25T16:36:48.119325+00:00"
+  },
+  {
+    "slug": "1447-civil-engineering-1",
+    "url": "https://vtu.internyet.in/internships/1447-civil-engineering-1",
+    "title": "Civil Engineering",
+    "company": "KRV BUILDERS & DEVELOPERS",
+    "notified_at": "2026-12-25T16:36:48.223793+00:00"
+  },
+  {
+    "slug": "173-full-stack-web-development-with-ai-internship",
+    "url": "https://vtu.internyet.in/internships/173-full-stack-web-development-with-ai-internship",
+    "title": "Full Stack Web Development with AI Internship",
+    "company": "techCentrix",
+    "notified_at": "2026-12-25T16:36:48.327208+00:00"
+  },
+  {
+    "slug": "173-business-growth-marketing-intern",
+    "url": "https://vtu.internyet.in/internships/173-business-growth-marketing-intern",
+    "title": "Business Growth & Marketing Intern",
+    "company": "techCentrix",
+    "notified_at": "2026-12-25T16:36:48.441771+00:00"
+  },
+  {
+    "slug": "173-digital-marketing-with-ai-tools-e-commerce-internship",
+    "url": "https://vtu.internyet.in/internships/173-digital-marketing-with-ai-tools-e-commerce-internship",
+    "title": "Digital Marketing with AI Tools & E-commerce Internship",
+    "company": "techCentrix",
+    "notified_at": "2026-12-25T16:36:48.538739+00:00"
+  },
+  {
+    "slug": "1113-machine-learning-for-beginners",
+    "url": "https://vtu.internyet.in/internships/1113-machine-learning-for-beginners",
+    "title": "Machine Learning for Beginners",
+    "company": "CCC",
+    "notified_at": "2026-12-25T16:36:48.638754+00:00"
+  },
+  {
+    "slug": "1113-machine-learning",
+    "url": "https://vtu.internyet.in/internships/1113-machine-learning",
+    "title": "Machine learning",
+    "company": "CCC",
+    "notified_at": "2026-12-25T16:36:48.746930+00:00"
+  },
+  {
+    "slug": "1411-python-full-stack",
+    "url": "https://vtu.internyet.in/internships/1411-python-full-stack",
+    "title": "Python Full Stack",
+    "company": "AXILEX CONSULTANCY SERVICES PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:48.842725+00:00"
+  },
+  {
+    "slug": "1411-artificial-intelligence-machine-learning",
+    "url": "https://vtu.internyet.in/internships/1411-artificial-intelligence-machine-learning",
+    "title": "Artificial Intelligence & Machine Learning",
+    "company": "AXILEX CONSULTANCY SERVICES PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:48.944779+00:00"
+  },
+  {
+    "slug": "234-data-science-and-machine-learning-intern",
+    "url": "https://vtu.internyet.in/internships/234-data-science-and-machine-learning-intern",
+    "title": "Data Science and Machine Learning Intern",
+    "company": "Samarth Meditech PVT LTD",
+    "notified_at": "2026-12-25T16:36:49.053753+00:00"
+  },
+  {
+    "slug": "362-ai-and-ml",
+    "url": "https://vtu.internyet.in/internships/362-ai-and-ml",
+    "title": "AI and ML",
+    "company": "Apponix Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:49.157344+00:00"
+  },
+  {
+    "slug": "362-mern-stack-development",
+    "url": "https://vtu.internyet.in/internships/362-mern-stack-development",
+    "title": "MERN Stack Development",
+    "company": "Apponix Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:49.261211+00:00"
+  },
+  {
+    "slug": "362-data-science",
+    "url": "https://vtu.internyet.in/internships/362-data-science",
+    "title": "Data Science",
+    "company": "Apponix Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:49.360850+00:00"
+  },
+  {
+    "slug": "450-java-development",
+    "url": "https://vtu.internyet.in/internships/450-java-development",
+    "title": "JAVA Development",
+    "company": "Innovant IT Solutions",
+    "notified_at": "2026-12-25T16:36:49.468818+00:00"
+  },
+  {
+    "slug": "267-data-engineer-analyst",
+    "url": "https://vtu.internyet.in/internships/267-data-engineer-analyst",
+    "title": "DATA Engineer Analyst",
+    "company": "GRIDSPARK LABS LLP",
+    "notified_at": "2026-12-25T16:36:49.568627+00:00"
+  },
+  {
+    "slug": "246-data-science-internship",
+    "url": "https://vtu.internyet.in/internships/246-data-science-internship",
+    "title": "Data Science Internship",
+    "company": "TSIAR SPORTS PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:49.673478+00:00"
+  },
+  {
+    "slug": "159-assistive-technology-product-development",
+    "url": "https://vtu.internyet.in/internships/159-assistive-technology-product-development",
+    "title": "Assistive Technology - Product Development",
+    "company": "Ada Lovelace Foundation",
+    "notified_at": "2026-12-25T16:36:49.791660+00:00"
+  },
+  {
+    "slug": "159-software-intern",
+    "url": "https://vtu.internyet.in/internships/159-software-intern",
+    "title": "Software Intern",
+    "company": "Ada Lovelace Foundation",
+    "notified_at": "2026-12-25T16:36:49.913843+00:00"
+  },
+  {
+    "slug": "159-product-develpment-ai-tools-and-automation",
+    "url": "https://vtu.internyet.in/internships/159-product-develpment-ai-tools-and-automation",
+    "title": "Product Develpment- AI Tools and Automation",
+    "company": "Ada Lovelace Foundation",
+    "notified_at": "2026-12-25T16:36:50.015565+00:00"
+  },
+  {
+    "slug": "7309-c2c-2027-where-campus-meets-corporate",
+    "url": "https://vtu.internyet.in/internships/7309-c2c-2027-where-campus-meets-corporate",
+    "title": "C2C 2027 - Where Campus Meets Corporate",
+    "company": "ELOGIXA TECHNOLOGY INDIA PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:50.132511+00:00"
+  },
+  {
+    "slug": "117-web-development",
+    "url": "https://vtu.internyet.in/internships/117-web-development",
+    "title": "Web Development",
+    "company": "KAKUNJE SOFTWARE PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:50.241377+00:00"
+  },
+  {
+    "slug": "117-artificial-intelligence-data-science",
+    "url": "https://vtu.internyet.in/internships/117-artificial-intelligence-data-science",
+    "title": "Artificial Intelligence & Data Science",
+    "company": "KAKUNJE SOFTWARE PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:50.342934+00:00"
+  },
+  {
+    "slug": "117-flutter-app-development",
+    "url": "https://vtu.internyet.in/internships/117-flutter-app-development",
+    "title": "Flutter App Development",
+    "company": "KAKUNJE SOFTWARE PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:50.443987+00:00"
+  },
+  {
+    "slug": "117-electronic-circuit-design-using-kicad",
+    "url": "https://vtu.internyet.in/internships/117-electronic-circuit-design-using-kicad",
+    "title": "Electronic Circuit Design using KiCad",
+    "company": "KAKUNJE SOFTWARE PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:50.555318+00:00"
+  },
+  {
+    "slug": "117-embedded-system-development",
+    "url": "https://vtu.internyet.in/internships/117-embedded-system-development",
+    "title": "Embedded System Development",
+    "company": "KAKUNJE SOFTWARE PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:50.664003+00:00"
+  },
+  {
+    "slug": "92-ai-powered-software-engineer",
+    "url": "https://vtu.internyet.in/internships/92-ai-powered-software-engineer",
+    "title": "AI Powered Software Engineer",
+    "company": "Theta Dynamics Private Limited",
+    "notified_at": "2026-12-25T16:36:50.762924+00:00"
+  },
+  {
+    "slug": "229-medical-electronics",
+    "url": "https://vtu.internyet.in/internships/229-medical-electronics",
+    "title": "Medical Electronics",
+    "company": "Alar Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:50.870813+00:00"
+  },
+  {
+    "slug": "229-intern-medical-electronics",
+    "url": "https://vtu.internyet.in/internships/229-intern-medical-electronics",
+    "title": "Intern - Medical Electronics",
+    "company": "Alar Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:50.975157+00:00"
+  },
+  {
+    "slug": "229-intern-iot",
+    "url": "https://vtu.internyet.in/internships/229-intern-iot",
+    "title": "Intern - IOT",
+    "company": "Alar Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:51.079220+00:00"
+  },
+  {
+    "slug": "229-gen-ai-developer",
+    "url": "https://vtu.internyet.in/internships/229-gen-ai-developer",
+    "title": "Gen AI Developer",
+    "company": "Alar Innovations Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:51.181003+00:00"
+  },
+  {
+    "slug": "231-r-d-intern",
+    "url": "https://vtu.internyet.in/internships/231-r-d-intern",
+    "title": "R & D Intern",
+    "company": "EDspire Research",
+    "notified_at": "2026-12-25T16:36:51.277586+00:00"
+  },
+  {
+    "slug": "1427-backend-development-1",
+    "url": "https://vtu.internyet.in/internships/1427-backend-development-1",
+    "title": "Backend Development",
+    "company": "Vulcan Learning Collective LLP",
+    "notified_at": "2026-12-25T16:36:51.384140+00:00"
+  },
+  {
+    "slug": "1441-embedded-hardware-designer",
+    "url": "https://vtu.internyet.in/internships/1441-embedded-hardware-designer",
+    "title": "Embedded Hardware Designer",
+    "company": "EARTKEY Innovation Private Limited",
+    "notified_at": "2026-12-25T16:36:51.485778+00:00"
+  },
+  {
+    "slug": "225-business-development-associate-1",
+    "url": "https://vtu.internyet.in/internships/225-business-development-associate-1",
+    "title": "Business Development Associate",
+    "company": "Prinston Smart Engineers",
+    "notified_at": "2026-12-25T16:36:51.595746+00:00"
+  },
+  {
+    "slug": "41-web-application-framework-software-javascript-solution-stack",
+    "url": "https://vtu.internyet.in/internships/41-web-application-framework-software-javascript-solution-stack",
+    "title": "Web application framework Software  javascript Solution stack",
+    "company": "RunShaw Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:51.699744+00:00"
+  },
+  {
+    "slug": "41-build-web-pages-with-html-and-css-for-beginners",
+    "url": "https://vtu.internyet.in/internships/41-build-web-pages-with-html-and-css-for-beginners",
+    "title": "Build web pages with HTML and CSS for beginners",
+    "company": "RunShaw Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:51.801585+00:00"
+  },
+  {
+    "slug": "41-deep-learning-applications",
+    "url": "https://vtu.internyet.in/internships/41-deep-learning-applications",
+    "title": "Deep Learning Applications",
+    "company": "RunShaw Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:51.898477+00:00"
+  },
+  {
+    "slug": "41-embedded-systems%20-%202",
+    "url": "https://vtu.internyet.in/internships/41-embedded-systems%20-%202",
+    "title": "Embedded Systems",
+    "company": "RunShaw Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:52.008262+00:00"
+  },
+  {
+    "slug": "41-embedded-systems - 2",
+    "url": "https://vtu.internyet.in/internships/41-embedded-systems - 2",
+    "title": "Embedded Systems",
+    "company": "RunShaw Technologies Private Limited",
+    "notified_at": "2026-12-25T16:36:52.120799+00:00"
+  },
+  {
+    "slug": "19-marketing-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-marketing-intern-1",
+    "title": "Marketing Intern",
+    "company": "INUNITY Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:52.230927+00:00"
+  },
+  {
+    "slug": "19-full-stack-developer-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-full-stack-developer-intern-1",
+    "title": "Full Stack Developer Intern",
+    "company": "INUNITY Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:52.338754+00:00"
+  },
+  {
+    "slug": "19-front-end-developer-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-front-end-developer-intern-1",
+    "title": "Front-End Developer Intern",
+    "company": "INUNITY Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:52.452907+00:00"
+  },
+  {
+    "slug": "19-back-end-developer-intern-1",
+    "url": "https://vtu.internyet.in/internships/19-back-end-developer-intern-1",
+    "title": "Back-End Developer Intern",
+    "company": "INUNITY Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:52.568179+00:00"
+  },
+  {
+    "slug": "19-community-engagement-intern",
+    "url": "https://vtu.internyet.in/internships/19-community-engagement-intern",
+    "title": "Community Engagement Intern",
+    "company": "INUNITY Pvt Ltd",
+    "notified_at": "2026-12-25T16:36:52.677746+00:00"
+  },
+  {
+    "slug": "809-mca-exclusive-python-full-stack-+ai",
+    "url": "https://vtu.internyet.in/internships/809-mca-exclusive-python-full-stack-+ai",
+    "title": "MCA EXCLUSIVE-PYTHON FULL STACK +AI",
+    "company": "Cloud Institution",
+    "notified_at": "2026-12-25T16:36:52.785368+00:00"
+  },
+  {
+    "slug": "809-robotics-internship",
+    "url": "https://vtu.internyet.in/internships/809-robotics-internship",
+    "title": "Robotics Internship",
+    "company": "Cloud Institution",
+    "notified_at": "2026-12-25T16:36:52.892426+00:00"
+  },
+  {
+    "slug": "809-pythonfull-stack",
+    "url": "https://vtu.internyet.in/internships/809-pythonfull-stack",
+    "title": "pythonfull stack",
+    "company": "Cloud Institution",
+    "notified_at": "2026-12-25T16:36:53.000741+00:00"
+  },
+  {
+    "slug": "1415-business-growth-outreach-intern",
+    "url": "https://vtu.internyet.in/internships/1415-business-growth-outreach-intern",
+    "title": "Business Growth & Outreach Intern",
+    "company": "Off-Look Innovations",
+    "notified_at": "2026-12-25T16:36:53.107737+00:00"
+  },
+  {
+    "slug": "1415-outreach-and-technical-officer-internship-1",
+    "url": "https://vtu.internyet.in/internships/1415-outreach-and-technical-officer-internship-1",
+    "title": "Outreach and Technical Officer Internship",
+    "company": "Off-Look Innovations",
+    "notified_at": "2026-12-25T16:36:53.211272+00:00"
+  },
+  {
+    "slug": "187-business-development-representative-bdr-internship",
+    "url": "https://vtu.internyet.in/internships/187-business-development-representative-bdr-internship",
+    "title": "Business Development Representative (BDR) Internship",
+    "company": "Arlig Technologies LLP",
+    "notified_at": "2026-12-25T16:36:53.320338+00:00"
+  },
+  {
+    "slug": "327-professional-internship-in-mechanical-product-design-manufacturing-engineering-industry-oriented-design-analysis-and-manufacturing",
+    "url": "https://vtu.internyet.in/internships/327-professional-internship-in-mechanical-product-design-manufacturing-engineering-industry-oriented-design-analysis-and-manufacturing",
+    "title": "Professional Internship in Mechanical Product Design & Manufacturing Engineering – Industry-Oriented Design, Analysis and Manufacturing",
+    "company": "TECH MANTRA",
+    "notified_at": "2026-12-25T16:36:53.430809+00:00"
+  },
+  {
+    "slug": "327-bim-based-building-design-and-coordination-using-revit-architecture-and-navisworks",
+    "url": "https://vtu.internyet.in/internships/327-bim-based-building-design-and-coordination-using-revit-architecture-and-navisworks",
+    "title": "BIM-Based Building Design and Coordination using Revit Architecture and Navisworks",
+    "company": "TECH MANTRA",
+    "notified_at": "2026-12-25T16:36:53.526660+00:00"
+  },
+  {
+    "slug": "328-practical-ai-engineering-machine-learning-deep-learning-and-nlp",
+    "url": "https://vtu.internyet.in/internships/328-practical-ai-engineering-machine-learning-deep-learning-and-nlp",
+    "title": "Practical AI Engineering: Machine Learning, Deep Learning and NLP.",
+    "company": "Sumukha Infotech",
+    "notified_at": "2026-12-25T16:36:53.622778+00:00"
+  },
+  {
+    "slug": "1030-trainee-engineer-1",
+    "url": "https://vtu.internyet.in/internships/1030-trainee-engineer-1",
+    "title": "TRAINEE ENGINEER",
+    "company": "CAL TECHNOLOGIES",
+    "notified_at": "2026-12-25T16:36:53.733808+00:00"
+  },
+  {
+    "slug": "956-full-stack-developer-intern",
+    "url": "https://vtu.internyet.in/internships/956-full-stack-developer-intern",
+    "title": "Full Stack Developer Intern",
+    "company": "METAQODE TECHNOLOGIES PRIVATE LIMITED",
+    "notified_at": "2026-12-25T16:36:54.053728+00:00"
+  },
+  {
+    "slug": "42-devops-and-mlops-intern-ai-in-deployment",
+    "url": "https://vtu.internyet.in/internships/42-devops-and-mlops-intern-ai-in-deployment",
+    "title": "DevOps and MLOps Intern (AI in Deployment)",
+    "company": "Technical Career Education (TCE) Private Limited",
+    "notified_at": "2026-12-25T16:36:54.163308+00:00"
   }
 ]
