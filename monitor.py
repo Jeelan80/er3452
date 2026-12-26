@@ -15,7 +15,7 @@ import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -103,6 +103,8 @@ def discover_new_internships(
             continue
         if not matches_discovery_criteria(raw):
             continue
+        if is_deadline_expired(raw.get("deadline")):
+            continue
         seen_now.add(slug)
         city = raw.get("city")
         city_name = city.get("name") if isinstance(city, dict) else city
@@ -121,6 +123,22 @@ def discover_new_internships(
     return discovered
 
 
+IST = timezone(timedelta(hours=5, minutes=30))
+
+
+def is_deadline_expired(deadline: str | None) -> bool:
+    """Return True if deadline (YYYY-MM-DD) is strictly before today in IST."""
+    if not deadline:
+        return False
+    raw = str(deadline).strip()[:10]
+    try:
+        dl = date.fromisoformat(raw)
+    except ValueError:
+        return False
+    today_ist = datetime.now(IST).date()
+    return dl < today_ist
+
+
 def is_apply_now_available(data: dict[str, Any]) -> bool:
     """Mirror VTU InternYet frontend logic for rendering the 'Apply Now' button."""
     if data.get("is_closed_or_removed"):
@@ -131,6 +149,8 @@ def is_apply_now_available(data: dict[str, Any]) -> bool:
     if not company.get("is_application_enabled", False):
         return False
     if company.get("is_under_scrutiny", True):
+        return False
+    if is_deadline_expired(data.get("deadline")):
         return False
     return True
 
@@ -156,6 +176,8 @@ def check_internship(
 
         if is_apply_now_available(data):
             return item, "apply_now", data
+        if is_deadline_expired(data.get("deadline")):
+            return item, "deadline_expired", data
         company = data.get("company") or {}
         if company.get("is_under_scrutiny"):
             return item, "under_scrutiny", data
