@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -64,13 +65,75 @@ def build_session() -> requests.Session:
     return session
 
 
-def matches_discovery_criteria(data: dict[str, Any]) -> bool:
-    """Match user criteria: Free or Stipend (not Paid / Paid-Stipend) AND Hybrid or Onsite."""
+NON_TECH_RE = re.compile(
+    r"\b(civil|mechanical|construction|marketing|sales|business development|bda|hr|"
+    r"human resource|accountant|seo|social media|content creator|graphic design|"
+    r"video edit|brand|community|growth|interior|structural|cad|manufacturing|"
+    r"quality|printing|valuation|site engineer|counselor|counsellor|recruiter|"
+    r"operations|finance|product management|game based|math games|teaching|trainer|"
+    r"pharmac|chemical|biotech|agri|textile|electrical|plc|scada|autocad|motor)\b",
+    re.I,
+)
+TECH_RE = re.compile(
+    r"\b(ai|ml|artificial intelligence|machine learning|llm|genai|gen ai|generative|"
+    r"data scien|data eng|data analy|deep learning|computer vision|nlp|agent|mlops|"
+    r"llmops|software|developer|development|full.?stack|front.?end|back.?end|web|"
+    r"mobile|flutter|react|node|python|java|mern|mean|devops|cloud|sre|aws|azure|"
+    r"gcp|cyber|security|pentest|soc|blockchain|qa|sdet|testing|automation|iot|"
+    r"embedded|vlsi|firmware|robotics|database|sql|api|engineer|intern developer|tech)\b",
+    re.I,
+)
+AI_ML_RE = re.compile(
+    r"\b(ai|ml|artificial intelligence|machine learning|llm|genai|gen ai|generative|"
+    r"data scien|deep learning|computer vision|nlp|agent|mlops|llmops|rag|prompt)\b",
+    re.I,
+)
+
+
+def is_bengaluru(data: dict[str, Any]) -> bool:
+    city = data.get("city")
+    city_name = city.get("name") if isinstance(city, dict) else city
+    c = (city_name or "").strip().lower()
+    return "bengaluru" in c or "bangalore" in c
+
+
+def is_tech_role(title: str) -> bool:
+    if not title:
+        return False
+    if TECH_RE.search(title) and not NON_TECH_RE.search(title):
+        return True
+    if AI_ML_RE.search(title) and not re.search(
+        r"\b(marketing|sales|seo|content|growth|hr|civil|mechanical)\b", title, re.I
+    ):
+        return True
+    return False
+
+
+def should_notify(data: dict[str, Any]) -> tuple[bool, str]:
+    """Return (allowed, reason). Only alert for Bengaluru tech Free/Stipend Hybrid/Onsite."""
     itype = (data.get("type") or "").strip().lower()
     mode = (data.get("work_mode") or "").strip().lower()
+    title = (data.get("title") or "").strip()
+
     if itype not in ("free", "stipend"):
-        return False
-    return mode in ("hybrid", "onsite")
+        return False, f"type={data.get('type')}"
+    if "paid internship" in title.lower():
+        return False, "paid_in_title"
+    if mode not in ("hybrid", "onsite"):
+        return False, f"mode={data.get('work_mode')}"
+    if not is_bengaluru(data):
+        city = data.get("city")
+        city_name = city.get("name") if isinstance(city, dict) else city
+        return False, f"city={city_name}"
+    if not is_tech_role(title):
+        return False, "non_tech"
+    return True, "ok"
+
+
+def matches_discovery_criteria(data: dict[str, Any]) -> bool:
+    """Match user criteria: Bengaluru tech roles, Free or Stipend, Hybrid or Onsite."""
+    ok, _ = should_notify(data)
+    return ok
 
 
 def discover_new_internships(
@@ -416,6 +479,23 @@ def main() -> int:
             continue
         seen_batch.add(url)
         title = data.get("title") or item.get("title") or item["slug"]
+        allowed, reason = should_notify(data)
+        if not allowed:
+            print(f"[SKIP-FILTER:{reason}] {title} ({url})")
+            if not args.dry_run:
+                notified_now.add(url)
+                if url not in notified_urls:
+                    notified.append(
+                        {
+                            "slug": item["slug"],
+                            "url": url,
+                            "title": title,
+                            "company": (data.get("company") or {}).get("name"),
+                            "skipped_reason": reason,
+                            "notified_at": datetime.now(timezone.utc).isoformat(),
+                        }
+                    )
+            continue
         if args.dry_run:
             print(f"[DRY-RUN] Would notify & remove: {title} ({url})")
             continue
