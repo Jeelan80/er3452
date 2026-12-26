@@ -1,9 +1,7 @@
 name: VTU Internship Monitor
 
 on:
-  # Run every 5 minutes (UTC), offset from :00/:05 to avoid peak queue delays
-  schedule:
-    - cron: '2-59/5 * * * *'
+  # Triggered externally every ~2 minutes via cron-job.org (workflow_dispatch)
   workflow_dispatch:
 
 permissions:

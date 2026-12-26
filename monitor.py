@@ -11,6 +11,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import subprocess
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -206,6 +207,57 @@ def send_ntfy(item: dict[str, Any], data: dict[str, Any]) -> None:
     resp.raise_for_status()
 
 
+def fetch_recent_ntfy_urls(since: str = "6h") -> set[str]:
+    """Return URLs already published to the ntfy topic recently (prevents duplicates on run overlap)."""
+    urls: set[str] = set()
+    try:
+        resp = requests.get(
+            f"{NTFY_URL}/json?poll=1&since={since}",
+            timeout=15,
+        )
+        resp.raise_for_status()
+        for line in resp.text.splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                msg = json.loads(line)
+                click = msg.get("click")
+                if click:
+                    urls.add(click)
+            except ValueError:
+                continue
+    except Exception as exc:  # noqa: BLE001
+        print(f"[WARN] Could not poll ntfy history for dedup: {exc}", file=sys.stderr)
+    return urls
+
+
+def fetch_remote_notified_urls() -> set[str]:
+    """Read origin/main:notified.json directly (no CDN cache) to catch concurrent pushes."""
+    urls: set[str] = set()
+    try:
+        subprocess.run(
+            ["git", "fetch", "--quiet", "origin", "main"],
+            cwd=ROOT_DIR,
+            timeout=15,
+            check=True,
+        )
+        out = subprocess.check_output(
+            ["git", "show", "origin/main:notified.json"],
+            cwd=ROOT_DIR,
+            timeout=10,
+            text=True,
+        )
+        data = json.loads(out)
+        if isinstance(data, list):
+            for entry in data:
+                if isinstance(entry, dict) and entry.get("url"):
+                    urls.add(entry["url"])
+    except Exception as exc:  # noqa: BLE001
+        print(f"[WARN] Could not read origin/main notified.json for dedup: {exc}", file=sys.stderr)
+    return urls
+
+
 def load_json(path: Path) -> list[dict[str, Any]]:
     if not path.exists():
         return []
@@ -327,27 +379,53 @@ def main() -> int:
 
     print(f"Found {len(newly_available)} newly available internship(s)!")
     notified_now: set[str] = set()
+    already_sent_urls: set[str] = set()
+    seen_batch: set[str] = set()
+
+    if not args.dry_run:
+        # Refresh both origin/main:notified.json and recent ntfy history right
+        # before sending so overlapping runs never send duplicate alerts.
+        already_sent_urls |= fetch_remote_notified_urls()
+        already_sent_urls |= fetch_recent_ntfy_urls(since="6h")
 
     for item, data in newly_available:
+        url = item["url"]
+        if url in seen_batch:
+            continue
+        seen_batch.add(url)
         title = data.get("title") or item.get("title") or item["slug"]
         if args.dry_run:
-            print(f"[DRY-RUN] Would notify & remove: {title} ({item['url']})")
+            print(f"[DRY-RUN] Would notify & remove: {title} ({url})")
+            continue
+        if url in already_sent_urls or url in notified_urls:
+            print(f"[SKIP-DUP] Already notified: {title} ({url})")
+            notified_now.add(url)
+            if url not in notified_urls:
+                notified.append(
+                    {
+                        "slug": item["slug"],
+                        "url": url,
+                        "title": title,
+                        "company": (data.get("company") or {}).get("name"),
+                        "notified_at": datetime.now(timezone.utc).isoformat(),
+                    }
+                )
             continue
         try:
             send_ntfy(item, data)
-            print(f"[NOTIFIED] {title} ({item['url']})")
-            notified_now.add(item["url"])
+            print(f"[NOTIFIED] {title} ({url})")
+            notified_now.add(url)
             notified.append(
                 {
                     "slug": item["slug"],
-                    "url": item["url"],
+                    "url": url,
                     "title": title,
                     "company": (data.get("company") or {}).get("name"),
                     "notified_at": datetime.now(timezone.utc).isoformat(),
                 }
             )
         except Exception as exc:  # noqa: BLE001
-            print(f"[ERROR] Failed to send ntfy for {item['url']}: {exc}", file=sys.stderr)
+            print(f"[ERROR] Failed to send ntfy for {url}: {exc}", file=sys.stderr)
 
     if not args.dry_run and (notified_now or newly_discovered):
         updated_internships = [
