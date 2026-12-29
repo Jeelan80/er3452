@@ -2732,5 +2732,21 @@
     "company": "Roberon Technologies",
     "skipped_reason": "non_tech",
     "notified_at": "2026-12-29T05:38:34.866896+00:00"
+  },
+  {
+    "slug": "970-ml-engineer",
+    "url": "https://vtu.internyet.in/internships/970-ml-engineer",
+    "title": "ML Engineer",
+    "company": "KronoTech Labs",
+    "skipped_reason": "city=Belagavi",
+    "notified_at": "2026-12-29T06:43:23.733377+00:00"
+  },
+  {
+    "slug": "970-genai-engineer",
+    "url": "https://vtu.internyet.in/internships/970-genai-engineer",
+    "title": "GenAI Engineer",
+    "company": "KronoTech Labs",
+    "skipped_reason": "city=Belagavi",
+    "notified_at": "2026-12-29T06:43:23.733403+00:00"
   }
 ]
