@@ -2748,5 +2748,33 @@
     "company": "KronoTech Labs",
     "skipped_reason": "city=Belagavi",
     "notified_at": "2026-12-29T06:43:23.733403+00:00"
+  },
+  {
+    "slug": "994-java-full-stack-internship-with-generative-ai-1",
+    "url": "https://vtu.internyet.in/internships/994-java-full-stack-internship-with-generative-ai-1",
+    "title": "Java Full Stack Internship with Generative AI",
+    "company": "KodNest Technologies Pvt Ltd",
+    "notified_at": "2026-12-29T07:01:17.289164+00:00"
+  },
+  {
+    "slug": "994-python-full-stack-internship-with-generative-ai-1",
+    "url": "https://vtu.internyet.in/internships/994-python-full-stack-internship-with-generative-ai-1",
+    "title": "Python Full Stack Internship with Generative AI",
+    "company": "KodNest Technologies Pvt Ltd",
+    "notified_at": "2026-12-29T07:01:17.469384+00:00"
+  },
+  {
+    "slug": "994-agentic-ai-engineering-with-python-internship",
+    "url": "https://vtu.internyet.in/internships/994-agentic-ai-engineering-with-python-internship",
+    "title": "Agentic AI Engineering with Python Internship",
+    "company": "KodNest Technologies Pvt Ltd",
+    "notified_at": "2026-12-29T07:01:17.656690+00:00"
+  },
+  {
+    "slug": "994-agentic-ai-engineering-internship-with-python-1",
+    "url": "https://vtu.internyet.in/internships/994-agentic-ai-engineering-internship-with-python-1",
+    "title": "Agentic AI Engineering Internship with Python",
+    "company": "KodNest Technologies Pvt Ltd",
+    "notified_at": "2026-12-29T07:01:17.835239+00:00"
   }
 ]
