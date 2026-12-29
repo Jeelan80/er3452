@@ -2526,5 +2526,35 @@
     "company": "ABHIMO TECHNOLOGIES PRIVATE LIMITED",
     "skipped_reason": "city=Mangalore",
     "notified_at": "2026-12-28T16:41:32.892824+00:00"
+  },
+  {
+    "slug": "2897-a-full-stack-intern-for-healthcare-saas-apps",
+    "url": "https://vtu.internyet.in/internships/2897-a-full-stack-intern-for-healthcare-saas-apps",
+    "title": "A Full Stack Intern  for Healthcare SaaS Apps",
+    "company": "AYUSMART TECHNOLOGIES LLP",
+    "notified_at": "2026-12-29T04:31:58.103913+00:00"
+  },
+  {
+    "slug": "3284-java-full-stack-application-development",
+    "url": "https://vtu.internyet.in/internships/3284-java-full-stack-application-development",
+    "title": "Java Full-stack Application Development",
+    "company": "NYXSES INDIA PRIVATE LIMITED",
+    "notified_at": "2026-12-29T04:31:58.323737+00:00"
+  },
+  {
+    "slug": "3284-embedded-systems-linux-bsp-engineering-internship",
+    "url": "https://vtu.internyet.in/internships/3284-embedded-systems-linux-bsp-engineering-internship",
+    "title": "Embedded Systems & Linux BSP Engineering Internship",
+    "company": "NYXSES INDIA PRIVATE LIMITED",
+    "skipped_reason": "city=Belagavi",
+    "notified_at": "2026-12-29T04:31:58.323781+00:00"
+  },
+  {
+    "slug": "1214-erp-development-ai-integration-internship",
+    "url": "https://vtu.internyet.in/internships/1214-erp-development-ai-integration-internship",
+    "title": "ERP Development & AI Integration Internship",
+    "company": "Clickcrawl Media Private Limited",
+    "skipped_reason": "city=Hubli",
+    "notified_at": "2026-12-29T04:31:58.323794+00:00"
   }
 ]
