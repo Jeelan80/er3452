@@ -2798,5 +2798,19 @@
     "company": "CADD Training centre",
     "skipped_reason": "city=Davanagere",
     "notified_at": "2026-12-29T13:26:08.262303+00:00"
+  },
+  {
+    "slug": "1475-web-development-internship",
+    "url": "https://vtu.internyet.in/internships/1475-web-development-internship",
+    "title": "Web Development Internship",
+    "company": "Zefender",
+    "notified_at": "2026-12-29T17:00:18.408730+00:00"
+  },
+  {
+    "slug": "1475-frontend-development-internship",
+    "url": "https://vtu.internyet.in/internships/1475-frontend-development-internship",
+    "title": "Frontend Development Internship",
+    "company": "Zefender",
+    "notified_at": "2026-12-29T17:00:18.442018+00:00"
   }
 ]
