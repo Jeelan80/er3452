@@ -2851,5 +2851,54 @@
     "company": "VLSIGuru Learning Private Limited",
     "skipped_reason": "non_tech",
     "notified_at": "2026-12-30T06:29:36.819581+00:00"
+  },
+  {
+    "slug": "29-mlops",
+    "url": "https://vtu.internyet.in/internships/29-mlops",
+    "title": "MLops",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:29.393229+00:00"
+  },
+  {
+    "slug": "29-embedded-engineer",
+    "url": "https://vtu.internyet.in/internships/29-embedded-engineer",
+    "title": "Embedded engineer",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:29.501228+00:00"
+  },
+  {
+    "slug": "29-forward-deployed-engineer",
+    "url": "https://vtu.internyet.in/internships/29-forward-deployed-engineer",
+    "title": "Forward Deployed engineer",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:29.608678+00:00"
+  },
+  {
+    "slug": "29-business-developer-1",
+    "url": "https://vtu.internyet.in/internships/29-business-developer-1",
+    "title": "Business developer",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:29.726554+00:00"
+  },
+  {
+    "slug": "29-ai-robotic-intern",
+    "url": "https://vtu.internyet.in/internships/29-ai-robotic-intern",
+    "title": "AI Robotic intern",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:29.829148+00:00"
+  },
+  {
+    "slug": "29-java-full-stack",
+    "url": "https://vtu.internyet.in/internships/29-java-full-stack",
+    "title": "Java full stack",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:29.928767+00:00"
+  },
+  {
+    "slug": "29-devops",
+    "url": "https://vtu.internyet.in/internships/29-devops",
+    "title": "Devops",
+    "company": "Techmiya Solutions Private Limited",
+    "notified_at": "2026-12-30T07:07:30.035568+00:00"
   }
 ]
