@@ -2819,5 +2819,37 @@
     "title": "STPL-AutoDocGen – AI Code Comment Generator",
     "company": "Snipe Tech Pvt Ltd",
     "notified_at": "2026-12-30T03:35:15.048379+00:00"
+  },
+  {
+    "slug": "630-design-and-verification-internship",
+    "url": "https://vtu.internyet.in/internships/630-design-and-verification-internship",
+    "title": "Design and Verification Internship",
+    "company": "VLSIGuru Learning Private Limited",
+    "skipped_reason": "non_tech",
+    "notified_at": "2026-12-30T06:29:36.819529+00:00"
+  },
+  {
+    "slug": "630-analog-layout-internship",
+    "url": "https://vtu.internyet.in/internships/630-analog-layout-internship",
+    "title": "Analog Layout Internship",
+    "company": "VLSIGuru Learning Private Limited",
+    "skipped_reason": "non_tech",
+    "notified_at": "2026-12-30T06:29:36.819558+00:00"
+  },
+  {
+    "slug": "630-rtl-design-and-integration-internship",
+    "url": "https://vtu.internyet.in/internships/630-rtl-design-and-integration-internship",
+    "title": "RTL Design and Integration Internship",
+    "company": "VLSIGuru Learning Private Limited",
+    "skipped_reason": "non_tech",
+    "notified_at": "2026-12-30T06:29:36.819571+00:00"
+  },
+  {
+    "slug": "630-dft-training-cum-internship",
+    "url": "https://vtu.internyet.in/internships/630-dft-training-cum-internship",
+    "title": "DFT Training cum Internship",
+    "company": "VLSIGuru Learning Private Limited",
+    "skipped_reason": "non_tech",
+    "notified_at": "2026-12-30T06:29:36.819581+00:00"
   }
 ]
